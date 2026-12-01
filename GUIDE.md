@@ -57,6 +57,7 @@ A step-by-step guide to running Ubuntu from an external USB drive while Windows 
    - [Mute the sound while the screen is locked](#mute-the-sound-while-the-screen-is-locked)
    - [Look up words from the Super search](#look-up-words-from-the-super-search)
    - [Mouse drags that break into clicks](#mouse-drags-that-break-into-clicks)
+   - [New windows that open behind, with an "is ready" notification](#new-windows-that-open-behind-with-an-is-ready-notification)
 10. [Troubleshooting](#10-troubleshooting)
 11. [How to undo everything](#11-how-to-undo-everything)
 12. [Sources](#12-sources)
@@ -711,6 +712,10 @@ GNOME has no setting to go quiet when you lock the screen. [MUTE-ON-LOCK.md](MUT
 ### Mouse drags that break into clicks
 
 If dragging only works when you press the mouse button hard, the button's switch is wearing out and sends short releases while you hold it. [MOUSE-CHATTER.md](MOUSE-CHATTER.md) shows how to confirm that with `evtest`, and installs a small background program that hides those releases.
+
+### New windows that open behind, with an "is ready" notification
+
+Sometimes a program you open doesn't come to the front, and GNOME shows a notification such as *"Files is ready"* that you have to click first. That's GNOME's focus-stealing prevention, and it has no setting to turn it off. [FOCUS-STEALING.md](FOCUS-STEALING.md) explains why it happens and installs a small extension that brings the window to the front instead.
 
 ---
 
